@@ -1,0 +1,931 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView xmlns:tools="http://schemas.android.com/tools"
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/background_color"
+        android:fillViewport="true"
+        tools:context=".ShopActivity">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/scrollContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <include
+                android:id="@+id/searchbar"
+                layout="@layout/search_bar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_marginTop="165dp"
+                android:layout_marginEnd="15dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/subtopic"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="27dp"
+                android:layout_marginTop="100dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="@string/subtopic1"
+                android:textColor="@color/accentcolor"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/shopTitle" />
+
+            <TextView
+                android:id="@+id/address"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="27dp"
+                android:layout_marginTop="40dp"
+                android:alpha="0.8"
+                android:fontFamily="@font/poppins_bold"
+                android:text="@string/address"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/shopTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="27dp"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/poppins_extrabold"
+                android:lineSpacingExtra="-10sp"
+                android:text="@string/shopTitle"
+                android:textColor="@color/accentcolor"
+                android:textSize="48sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/address" />
+
+            <ImageView
+                android:id="@+id/notificationIcon"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginStart="145dp"
+                android:layout_marginTop="40dp"
+                android:padding="3dp"
+                android:scaleType="centerCrop"
+                app:layout_constraintStart_toEndOf="@+id/address"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/notification" />
+
+            <ImageView
+                android:id="@+id/shoppingCartIcon"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="40dp"
+                android:padding="3dp"
+                android:scaleType="centerCrop"
+                app:layout_constraintStart_toEndOf="@+id/notificationIcon"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/shoppingcart" />
+
+            <!-- End of the Topics and texts -->
+
+            <!--Category Cards -->
+            <HorizontalScrollView
+                android:id="@+id/categoryScroll"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:overScrollMode="never"
+                android:scrollbars="none"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/subtopic">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="-10dp"
+                    android:orientation="horizontal"
+                    android:paddingStart="27dp"
+                    android:paddingEnd="27dp">
+
+                    <!-- Category card 1 -->
+                    <LinearLayout
+                        android:id="@+id/cat1cards"
+                        android:layout_width="134dp"
+                        android:layout_height="175dp"
+                        android:layout_marginStart="5dp"
+                        android:layout_marginTop="28dp"
+                        android:background="@drawable/categorycard"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/cat1topic"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="15dp"
+                            android:layout_marginTop="15dp"
+                            android:fontFamily="@font/poppins_bold"
+                            android:lineSpacingExtra="-8dp"
+                            android:text="@string/cat1topic"
+                            android:textColor="@color/white"
+                            android:textSize="25sp" />
+
+                        <TextView
+                            android:id="@+id/cat1description"
+                            android:layout_width="82dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="15dp"
+                            android:layout_marginTop="-5dp"
+                            android:alpha="0.8"
+                            android:fontFamily="@font/poppins_regular"
+                            android:lineSpacingExtra="-2dp"
+                            android:text="@string/cat1description"
+                            android:textColor="@color/white"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <!-- Cat 1 image -->
+                    <ImageView
+                        android:id="@+id/cat1image"
+                        android:layout_width="120dp"
+                        android:layout_height="164dp"
+                        android:layout_marginStart="-55dp"
+                        android:layout_marginTop="80dp"
+                        android:scaleType="centerCrop"
+                        app:srcCompat="@drawable/plushyimage" />
+
+                    <!-- Category card 2 -->
+                    <LinearLayout
+                        android:id="@+id/cat2card"
+                        android:layout_width="134dp"
+                        android:layout_height="175dp"
+                        android:layout_marginStart="0dp"
+                        android:layout_marginTop="28dp"
+                        android:background="@drawable/categorycard"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/cat2topic"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="15dp"
+                            android:layout_marginTop="15dp"
+                            android:fontFamily="@font/poppins_bold"
+                            android:lineSpacingExtra="-8dp"
+                            android:text="@string/cat2topic"
+                            android:textColor="@color/white"
+                            android:textSize="25sp" />
+
+                        <TextView
+                            android:id="@+id/cat2description"
+                            android:layout_width="82dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="15dp"
+                            android:layout_marginTop="-5dp"
+                            android:alpha="0.8"
+                            android:fontFamily="@font/poppins_regular"
+                            android:lineSpacingExtra="-2dp"
+                            android:text="@string/cat2description"
+                            android:textColor="@color/white"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/cat2image"
+                        android:layout_width="120dp"
+                        android:layout_height="164dp"
+                        android:layout_marginStart="-55dp"
+                        android:layout_marginTop="80dp"
+                        android:scaleType="centerCrop"
+                        app:layout_constraintStart_toStartOf="@+id/cat2card"
+                        app:layout_constraintTop_toTopOf="@+id/cat2card"
+                        app:srcCompat="@drawable/plantimage" />
+                    <!-- Category 3 Card -->
+                    <LinearLayout
+                        android:id="@+id/cat3card"
+                        android:layout_width="134dp"
+                        android:layout_height="175dp"
+                        android:layout_marginStart="0dp"
+                        android:layout_marginTop="28dp"
+                        android:background="@drawable/categorycard"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/cat3topic"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="15dp"
+                            android:layout_marginTop="15dp"
+                            android:fontFamily="@font/poppins_bold"
+                            android:lineSpacingExtra="-8dp"
+                            android:text="@string/cat3topic"
+                            android:textColor="@color/white"
+                            android:textSize="25sp" />
+
+                        <TextView
+                            android:id="@+id/cat3description"
+                            android:layout_width="82dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="15dp"
+                            android:layout_marginTop="-5dp"
+                            android:alpha="0.8"
+                            android:fontFamily="@font/poppins_regular"
+                            android:lineSpacingExtra="-2dp"
+                            android:text="@string/cat3description"
+                            android:textColor="@color/white"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <ImageView
+                        android:id="@+id/cat3image"
+                        android:layout_width="120dp"
+                        android:layout_height="164dp"
+                        android:layout_marginStart="-55dp"
+                        android:layout_marginTop="80dp"
+                        android:scaleType="centerCrop"
+                        app:srcCompat="@drawable/snackimage" />
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <TextView
+                android:id="@+id/cat1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="27dp"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="@string/cat2topic"
+                android:textColor="@color/accentcolor"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/categoryScroll" />
+
+            <!-- Plant Power Items -->
+            <HorizontalScrollView
+                android:id="@+id/plantItems"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="27dp"
+                android:overScrollMode="never"
+                android:scrollbars="none"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/cat1">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="-10dp"
+                    android:orientation="horizontal"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/subtopic1">
+
+                    <!-- Plant card 1 -->
+                    <LinearLayout
+                        android:id="@+id/plant1card"
+                        android:layout_width="wrap_content"
+                        android:layout_height="130dp"
+                        android:layout_marginTop="28dp"
+                        android:background="@drawable/itemcard"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="100dp"
+                            android:layout_height="112dp"
+                            android:scaleType="centerCrop"
+                            app:srcCompat="@drawable/plant1" />
+
+                        <LinearLayout
+                            android:layout_width="183dp"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/plant1topic"
+                                android:layout_width="153dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="15dp"
+                                android:fontFamily="@font/poppins_bold"
+                                android:lineSpacingExtra="-8dp"
+                                android:text="@string/plant1topic"
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <TextView
+                                android:id="@+id/plant1description"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="-3dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:lineSpacingExtra="-2dp"
+                                android:text="@string/plant1description"
+                                android:textColor="@color/black"
+                                android:textSize="10sp" />
+
+                            <TextView
+                                android:id="@+id/plant1price"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginBottom="5dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_semibold"
+                                android:text="@string/plant1price"
+                                android:textColor="@color/black"
+                                android:textSize="15sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Plant card 2 -->
+                    <LinearLayout
+                        android:id="@+id/plant2card"
+                        android:layout_width="wrap_content"
+                        android:layout_height="130dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="28dp"
+                        android:background="@drawable/itemcard"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="100dp"
+                            android:layout_height="112dp"
+                            android:scaleType="centerCrop"
+                            app:srcCompat="@drawable/plant2" />
+
+                        <LinearLayout
+                            android:layout_width="183dp"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/plant2topic"
+                                android:layout_width="153dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="15dp"
+                                android:fontFamily="@font/poppins_bold"
+                                android:lineSpacingExtra="-8dp"
+                                android:text="@string/plant2topic"
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <TextView
+                                android:id="@+id/plant2description"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="-3dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:lineSpacingExtra="-2dp"
+                                android:text="@string/plant2description"
+                                android:textColor="@color/black"
+                                android:textSize="10sp" />
+
+                            <TextView
+                                android:id="@+id/plant2price"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginBottom="5dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_semibold"
+                                android:text="@string/plant2price"
+                                android:textColor="@color/black"
+                                android:textSize="15sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Plant card 3 -->
+                    <LinearLayout
+                        android:id="@+id/plant3card"
+                        android:layout_width="wrap_content"
+                        android:layout_height="130dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="28dp"
+                        android:background="@drawable/itemcard"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="100dp"
+                            android:layout_height="112dp"
+                            android:scaleType="centerCrop"
+                            app:srcCompat="@drawable/plant3" />
+
+                        <LinearLayout
+                            android:layout_width="183dp"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/plant3topic"
+                                android:layout_width="153dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="15dp"
+                                android:fontFamily="@font/poppins_bold"
+                                android:lineSpacingExtra="-8dp"
+                                android:text="@string/plant3topic"
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <TextView
+                                android:id="@+id/plant3description"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="-3dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:lineSpacingExtra="-2dp"
+                                android:text="@string/plant3description"
+                                android:textColor="@color/black"
+                                android:textSize="10sp" />
+
+                            <TextView
+                                android:id="@+id/plant3price"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginBottom="5dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_semibold"
+                                android:text="@string/plant3price"
+                                android:textColor="@color/black"
+                                android:textSize="15sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <TextView
+                android:id="@+id/cat2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="27dp"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="@string/cat1topic"
+                android:textColor="@color/accentcolor"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/plantItems" />
+
+            <!-- Cuddle Zone Items -->
+            <HorizontalScrollView
+                android:id="@+id/cuddleZone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="27dp"
+                android:overScrollMode="never"
+                android:scrollbars="none"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/cat2">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="-10dp"
+                    android:orientation="horizontal"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/subtopic1">
+
+                    <!-- Toy card 1 -->
+                    <LinearLayout
+                        android:id="@+id/toy1card"
+                        android:layout_width="wrap_content"
+                        android:layout_height="130dp"
+                        android:layout_marginTop="28dp"
+                        android:background="@drawable/itemcard"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="100dp"
+                            android:layout_height="112dp"
+                            android:padding="5dp"
+                            android:scaleType="centerCrop"
+                            app:srcCompat="@drawable/plushyimage" />
+
+                        <LinearLayout
+                            android:layout_width="183dp"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/toy1topic"
+                                android:layout_width="153dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="15dp"
+                                android:fontFamily="@font/poppins_bold"
+                                android:lineSpacingExtra="-8dp"
+                                android:text="@string/toy1topic"
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <TextView
+                                android:id="@+id/toy1description"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="-3dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:lineSpacingExtra="-2dp"
+                                android:text="@string/toy1description"
+                                android:textColor="@color/black"
+                                android:textSize="10sp" />
+
+                            <TextView
+                                android:id="@+id/toy1price"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginBottom="5dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_semibold"
+                                android:text="@string/toy1price"
+                                android:textColor="@color/black"
+                                android:textSize="15sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Toy card 2 -->
+                    <LinearLayout
+                        android:id="@+id/toy2card"
+                        android:layout_width="wrap_content"
+                        android:layout_height="130dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="28dp"
+                        android:background="@drawable/itemcard"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="100dp"
+                            android:layout_height="112dp"
+                            android:layout_marginEnd="10dp"
+                            android:padding="10dp"
+                            android:scaleType="centerCrop"
+                            app:srcCompat="@drawable/icecreams" />
+
+                        <LinearLayout
+                            android:layout_width="183dp"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/toy2topic"
+                                android:layout_width="153dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="15dp"
+                                android:fontFamily="@font/poppins_bold"
+                                android:lineSpacingExtra="-8dp"
+                                android:text="@string/toy2topic"
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <TextView
+                                android:id="@+id/toy2description"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="-3dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:lineSpacingExtra="-2dp"
+                                android:text="@string/toy2description"
+                                android:textColor="@color/black"
+                                android:textSize="10sp" />
+
+                            <TextView
+                                android:id="@+id/toy2price"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginBottom="5dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_semibold"
+                                android:text="@string/toy2price"
+                                android:textColor="@color/black"
+                                android:textSize="15sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <!-- Toy card 3 -->
+                    <LinearLayout
+                        android:id="@+id/toy3card"
+                        android:layout_width="wrap_content"
+                        android:layout_height="130dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="28dp"
+                        android:background="@drawable/itemcard"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="80dp"
+                            android:layout_height="100dp"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginEnd="0dp"
+                            android:padding="15dp"
+                            android:scaleType="centerCrop"
+                            app:srcCompat="@drawable/octupus" />
+
+                        <LinearLayout
+                            android:layout_width="183dp"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/toy3topic"
+                                android:layout_width="153dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="15dp"
+                                android:fontFamily="@font/poppins_bold"
+                                android:lineSpacingExtra="-8dp"
+                                android:text="@string/toy3topic"
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <TextView
+                                android:id="@+id/toy3description"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="-3dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:lineSpacingExtra="-2dp"
+                                android:text="@string/toy3description"
+                                android:textColor="@color/black"
+                                android:textSize="10sp" />
+
+                            <TextView
+                                android:id="@+id/toy3price"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginBottom="5dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_semibold"
+                                android:text="@string/toy2price"
+                                android:textColor="@color/black"
+                                android:textSize="15sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <TextView
+                android:id="@+id/cat3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="27dp"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/poppins_bold"
+                android:text="@string/cat3topic"
+                android:textColor="@color/accentcolor"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/cuddleZone" />
+
+            <!-- Snack Shack Items -->
+            <HorizontalScrollView
+                android:id="@+id/snackShack"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="27dp"
+                android:overScrollMode="never"
+                android:scrollbars="none"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintHorizontal_bias="0.5"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@+id/cat3">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="-10dp"
+                    android:layout_marginBottom="150dp"
+                    android:orientation="horizontal"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/subtopic1">
+
+                    <!-- Snack Card 1 -->
+                    <LinearLayout
+                        android:id="@+id/snack1card"
+                        android:layout_width="wrap_content"
+                        android:layout_height="130dp"
+                        android:layout_marginTop="28dp"
+                        android:background="@drawable/itemcard"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="100dp"
+                            android:layout_height="112dp"
+                            android:padding="0dp"
+                            android:scaleType="centerCrop"
+                            app:srcCompat="@drawable/snack1" />
+
+                        <LinearLayout
+                            android:layout_width="183dp"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/snack1topic"
+                                android:layout_width="153dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="15dp"
+                                android:fontFamily="@font/poppins_bold"
+                                android:lineSpacingExtra="-8dp"
+                                android:text="@string/snack1topic"
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <TextView
+                                android:id="@+id/snack1description"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="-3dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:lineSpacingExtra="-2dp"
+                                android:text="@string/snack1description"
+                                android:textColor="@color/black"
+                                android:textSize="10sp" />
+
+                            <TextView
+                                android:id="@+id/snack1price"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginBottom="5dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_semibold"
+                                android:text="@string/toy1price"
+                                android:textColor="@color/black"
+                                android:textSize="15sp" />
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <!-- Snack Card 2 -->
+                    <LinearLayout
+                        android:id="@+id/snack2card"
+                        android:layout_width="wrap_content"
+                        android:layout_height="130dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="28dp"
+                        android:background="@drawable/itemcard"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="100dp"
+                            android:layout_height="112dp"
+                            android:padding="0dp"
+                            android:scaleType="centerCrop"
+                            app:srcCompat="@drawable/snack2" />
+
+                        <LinearLayout
+                            android:layout_width="183dp"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/snack2topic"
+                                android:layout_width="153dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="15dp"
+                                android:fontFamily="@font/poppins_bold"
+                                android:lineSpacingExtra="-8dp"
+                                android:text="@string/snack2topic"
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <TextView
+                                android:id="@+id/snack2description"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="-3dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:lineSpacingExtra="-2dp"
+                                android:text="@string/snack2description"
+                                android:textColor="@color/black"
+                                android:textSize="10sp" />
+
+                            <TextView
+                                android:id="@+id/snack2price"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginBottom="5dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_semibold"
+                                android:text="@string/toy1price"
+                                android:textColor="@color/black"
+                                android:textSize="15sp" />
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <!-- Snack Card 3 -->
+                    <LinearLayout
+                        android:id="@+id/snack3card"
+                        android:layout_width="wrap_content"
+                        android:layout_height="130dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="28dp"
+                        android:background="@drawable/itemcard"
+                        android:gravity="center"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="100dp"
+                            android:layout_height="112dp"
+                            android:padding="0dp"
+                            android:scaleType="centerCrop"
+                            app:srcCompat="@drawable/snack3" />
+
+                        <LinearLayout
+                            android:layout_width="183dp"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/snack3topic"
+                                android:layout_width="153dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="15dp"
+                                android:fontFamily="@font/poppins_bold"
+                                android:lineSpacingExtra="-8dp"
+                                android:text="@string/snack3topic"
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <TextView
+                                android:id="@+id/snack3description"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="-3dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:lineSpacingExtra="-2dp"
+                                android:text="@string/snack3description"
+                                android:textColor="@color/black"
+                                android:textSize="10sp" />
+
+                            <TextView
+                                android:id="@+id/snack3price"
+                                android:layout_width="154dp"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginBottom="5dp"
+                                android:alpha="0.8"
+                                android:fontFamily="@font/poppins_semibold"
+                                android:text="@string/toy1price"
+                                android:textColor="@color/black"
+                                android:textSize="15sp" />
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    </ScrollView>
+
+    <!-- Navigation Bar -->
+    <include
+        android:id="@+id/navBar"
+        layout="@layout/nav_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="250dp"
+        android:elevation="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+</RelativeLayout>

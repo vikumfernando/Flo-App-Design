@@ -1,0 +1,147 @@
+<resources>
+    <string name="app_name">MAD Assignment 2</string>
+
+    <!-- Loading page-->
+    <string name="logo_description">Flo Logo</string>
+
+    <!-- On board Page 1-->
+    <string name="title1">Track Your Carbon Print</string>
+    <string name="subtitle1">Watch the impact you make — every step counts, and together those steps add up to real change.</string>
+
+    <!-- On board Page 2-->
+    <string name="title2">Share and Inspire Others</string>
+    <string name="subtitle2">Post your eco-friendly actions, join challenges, and motivate friends</string>
+
+    <!-- On board Page 2-->
+    <string name="title3">Points and Leaderboard</string>
+    <string name="subtitle3">Collect points, redeem cool items, and climb the leaderboard with friends</string>
+
+    <!--Get started Page -->
+    <string name="getStartedText">Get Started</string>
+
+    <!--Skip Button text -->
+    <string name="skip_btn">skip</string>
+    <string name="logoName">FLO</string>
+
+    <!-- Post 1 text -->
+    <string name="username1">Vikum Fernando</string>
+    <string name="time1"> 1H ago</string>
+    <string name="description">Skipped driving today and biked to work! 🚴‍♂️💨 Saved 2.5 kg CO₂ 🌱♻️ Feeling good about small changes adding up! #nature #save3arth #CO2</string>
+    <string name="likecount">512</string>
+    <string name="commentcount">10</string>
+    <string name="sharecount">12</string>
+    <string name="points">15</string>
+
+    <!-- Post 2 text -->
+    <string name="username2">Lakmini Fernando</string>
+    <string name="time2">25 min ago</string>
+    <string name="description2">Just planted a little 🌳 today! Feels so good to give back to nature. Starting a small challenge — if you’ve got space, plant a tree too and share it here 🌱✨ Let’s see how many of us can join in this green journey together 💚 #TreeChallenge</string>
+
+    <!-- Post 3 Text -->
+    <string name="userName3">J Simpson</string>
+    <string name="description3">Fitness Fun Challenge\n\nStay active, stay healthy! 🏃‍♀️✨ Share a picture of yourself doing any fitness activity — it could be a workout, yoga, jogging, cycling, or even playing your favorite sport. Show us how you keep moving!</string>
+    <string name="point2">84</string>
+
+    <!-- Comments page -->
+    <string name="commentHint">Write a comment ...</string>
+    <string name="commentTopic">Comments</string>
+    <string name="cmntBtn">Send</string>
+    <string name="comment1">I joined the challenge today! Excited to plant my first tree</string>
+    <string name="comment2">Love this! Planting trees isn’t just good for the planet, it’s good for our mental health too. I’m motivated to plant more this week and encourage my friends to join as well!</string>
+
+
+    <!-- Start of the Shop page -->
+    <string name="address">Colombo, Srilanka</string>
+    <string name="shopTitle">Reward Your Eco Journey</string>
+    <string name="queryhint">Search for product name, type ...</string>
+    <string name="subtopic1">Discover Categories</string>
+    <string name="cat1topic">Cuddle Zone</string>
+    <string name="cat1description">Soft, squishy, \nand reward-worthy.</string>
+    <string name="cat2topic">Plant Power</string>
+    <string name="cat2description">Redeem and let the greening begin!</string>
+    <string name="cat3topic">Snack Shack</string>
+    <string name="cat3description">Yummy bites, that love you back</string>
+
+    <!-- Plant section -->
+
+    <!-- plant 1 -->
+    <string name="plant1topic">ZZ Plant</string>
+    <string name="plant1description">"Centuries old, the beloved tropical ZZ  Plant, also known as Zanzibar Gem, grows wild in the dry soils of East  Africa. "</string>
+    <string name="plant1price">450 🌱</string>
+
+    <!-- plant 2 -->
+    <string name="plant2topic">Parlor Palm</string>
+    <string name="plant2description">A graceful indoor plant, known for its lush green leaves \nand pure white blooms that freshen the air</string>
+    <string name="plant2price">300 🌱</string>
+
+    <!-- Plant 3 -->
+    <string name="plant3topic">Yellow Orchid</string>
+    <string name="plant3description">Southeast Asia, the Phalaenopsis Orchid, also known as the Moth Orchid</string>
+    <string name="plant3price">700 🌱</string>
+
+    <!-- Toy 1 -->
+    <string name="toy1topic">Capy Buddy</string>
+    <string name="toy1description">A super-chill capybara plush that’s soft, huggable, and ready to be your calm little companion</string>
+    <string name="toy1price">200 🌱</string>
+
+    <!-- Toy 2 -->
+    <string name="toy2topic">Sweet Treat Set</string>
+    <string name="toy2description">A colorful set of ice cream plushies—scoops of fun, sprinkles of joy, and always cool to cuddle</string>
+    <string name="toy2price">550 🌱</string>
+
+    <!-- Post Uploading Part -->
+
+    <string name="closeDescription">Closing button</string>
+    <string name="postTopic">Create Post</string>
+    <string name="email">vikumfernando@gmail.com</string>
+    <string name="inputHint">Anything On Your Mind?</string>
+
+    <!-- Post input types -->
+    <string name="posttopic2">Add To Your Post</string>
+    <string name="input1text">Photo/Video</string>
+    <string name="input2text">Gif</string>
+    <string name="input3text">Event</string>
+    <string name="input4text">Challenge</string>
+
+    <!-- Image descriptions -->
+    <string name="userProfilePic">Users profile picture</string>
+    <string name="post1">Uploading Post 1</string>
+    <string name="post2">Uploading Post 2</string>
+    <string name="post3">Uploading Post 3</string>
+    <string name="imageupload">upload image/video content</string>
+    <string name="gifupload">gif image</string>
+    <string name="uploadevent">event image</string>
+    <string name="uploadchlng">challenge image</string>
+    <string name="leadTopic1">Total Points</string>
+    <string name="pointCount">245</string>
+    <string name="userRank">Eco Explorer 🌱</string>
+
+    <!-- Leaderboard Text -->
+    <string name="leadTopic2">LEADERBOARD</string>
+    <string name="leader1name">\@vikumfernando</string>
+    <string name="leader1score">🏆 250</string>
+    <string name="leader2name">\@saliyabuwaneka</string>
+    <string name="leader3name">\@lakminifernandp</string>
+    <string name="points1">233</string>
+    <string name="points2">100</string>
+    <string name="points3">142</string>
+    <string name="points4">122</string>
+    <string name="username3">Tharindu Nethmal</string>
+    <string name="username4">Saliya Buwaneka</string>
+
+    <!-- Login Page -->
+    <string name="signinBtnText">Sign In</string>
+    <string name="signuptext">Sign Up</string>
+
+
+    <string name="toy3topic">Grumpypus</string>
+    <string name="toy3description">Grumpypus – the tiny octopus with a big attitude!</string>
+    <string name="snack1topic">Coconut Crunch</string>
+    <string name="snack1description">Coconut Crunch – crispy, sweet, and bursting with coconut goodness!</string>
+    <string name="snack2topic">Coconut Clusters</string>
+    <string name="snack2description">Coconut Clusters – bite-sized bursts of sweet, crunchy coconut delight!</string>
+    <string name="snack3topic">Crunchy Bites</string>
+    <string name="snack3description">Crispy, savory crackers – perfect for snacking anytime!</string>
+
+
+</resources>

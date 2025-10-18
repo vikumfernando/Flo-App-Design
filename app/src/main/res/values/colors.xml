@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="background_color">#F0EBE8</color>
+    <color name="ringcolor">#08CB00</color>
+    <color name = "accentcolor">#0B5648</color>
+    <color name = "lightGreen">#619747</color>
+    <color name = "opaclightGreen">#4D619747</color>
+
+    <color name="itemcard">#DEE1D2</color>
+</resources>
